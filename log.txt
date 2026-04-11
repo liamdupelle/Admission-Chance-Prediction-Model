@@ -1,0 +1,17 @@
+2026-04-10 18:57:46,927 - INFO - Started Running Function : unpickle_file
+2026-04-10 18:57:46,930 - INFO - Unpickling Machine Learning Model
+2026-04-10 18:57:46,938 - INFO - Successfully Unpickled models/MLPmodel.pkl
+2026-04-10 18:57:46,939 - INFO - Finished Running Function : unpickle_file
+2026-04-10 18:57:46,939 - INFO - Started Running Function : unpickle_file
+2026-04-10 18:57:46,939 - INFO - Unpickling Scaler
+2026-04-10 18:57:46,940 - INFO - Successfully Unpickled models/sc.pkl
+2026-04-10 18:57:46,940 - INFO - Finished Running Function : unpickle_file
+2026-04-10 18:57:46,954 - INFO - Started Running Function : transform_inputs
+2026-04-10 18:57:46,955 - INFO - Starting Transformation of Inputs
+2026-04-10 18:57:46,957 - INFO - Finished Transformations
+2026-04-10 18:57:46,958 - INFO - Finished Running Function : transform_inputs
+2026-04-10 18:57:46,959 - INFO - Started Running Function : predict_admission
+2026-04-10 18:57:46,959 - INFO - Prediction Started
+2026-04-10 18:57:46,963 - INFO - Prediction Finished
+2026-04-10 18:57:46,963 - INFO - Finished Running Function : predict_admission
+2026-04-10 18:57:46,965 - INFO - You are likely to be admitted into UCLA!
